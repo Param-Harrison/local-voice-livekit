@@ -1,0 +1,11 @@
+livekit
+livekit-api
+livekit-agents
+livekit-plugins-openai
+livekit-plugins-silero
+livekit-plugins-groq
+python-dotenv
+qdrant-client
+sentence-transformers
+pyyaml
+requests
